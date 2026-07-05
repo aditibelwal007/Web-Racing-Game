@@ -22,7 +22,9 @@ A modern and immersive browser-based racing game built with **React**, **TypeScr
 
 | Home Screen | Gameplay |
 |-------------|----------|
-| ![Home](public/screenshots/home.png) | ![Game](public/screenshots/game.png) |
+| <img width="1028" height="709" alt="race_game pic1" src="https://github.com/user-attachments/assets/a2d32bc2-b2cd-455d-a430-31a6810b7181" />
+<img width="656" height="708" alt="race-game pic2" src="https://github.com/user-attachments/assets/2d39e6fb-5fe2-4638-a5bb-8ac8b242e76f" />
+
 
 ---
 
